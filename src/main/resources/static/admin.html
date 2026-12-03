@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador2 Java - Painel</title>
+    <link rel="stylesheet" href="/assets/admin.css">
+</head>
+<body>
+    <div id="loginBox" class="card">
+        <h1>Gerenciador2 Java — Login</h1>
+        <form id="loginForm">
+            <label for="login">Login</label>
+            <input type="text" id="login" autocomplete="username" maxlength="100" required placeholder="Seu usuário">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" autocomplete="current-password" maxlength="256" required placeholder="Sua senha">
+            <button type="submit">Entrar</button>
+            <div id="loginErro" class="erro" role="alert"></div>
+        </form>
+    </div>
+
+    <div id="formBox" class="card hidden">
+        <h2 id="formTitulo">Nova Notícia</h2>
+        <form id="noticiaForm">
+            <input type="hidden" id="noticiaId">
+            <label for="chapeu">Chapéu</label>
+            <input type="text" id="chapeu" maxlength="150" placeholder="Ex: Política, Economia...">
+            <label for="titulo">Título *</label>
+            <input type="text" id="titulo" maxlength="500" required placeholder="Título da notícia">
+            <label for="subtitulo">Subtítulo</label>
+            <input type="text" id="subtitulo" placeholder="Resumo curto">
+            <label for="fonteNoticia">Fonte</label>
+            <input type="text" id="fonteNoticia" maxlength="50" value="Redação">
+            <label for="tipo">Editoria *</label>
+            <select id="tipo" required><option value="">Selecione uma editoria</option></select>
+            <label for="destaque">Disposição</label>
+            <select id="destaque"><option value="0">Normal</option><option value="1">Manchete</option><option value="2">Destaque</option></select>
+            <label for="texto">Texto *</label>
+            <textarea id="texto" required placeholder="Conteúdo da notícia"></textarea>
+            <label for="imagemPrincipal">Imagem principal (URL HTTP/HTTPS ou /caminho)</label>
+            <input id="imagemPrincipal" type="text" maxlength="250">
+            <label for="data">Data de publicacao (horario de Sao Paulo)</label>
+            <input id="data" type="datetime-local" step="1">
+            <div class="acoes">
+                <button type="submit" class="success">Salvar</button>
+                <button id="cancelar" type="button" class="secondary">Cancelar</button>
+            </div>
+            <div id="formErro" class="erro" role="alert"></div>
+        </form>
+    </div>
+
+    <div id="painelBox" class="card hidden">
+        <div class="noticia">
+            <h1>Últimas Notícias</h1>
+            <div class="acoes">
+                <button id="nova" class="success">+ Nova Notícia</button>
+                <button id="sair" class="secondary">Sair</button>
+            </div>
+        </div>
+        <p id="sessao"></p>
+        <div id="painelErro" role="alert" class="erro"></div>
+        <div id="listaNoticias">Carregando...</div>
+        <div class="paginacao">
+            <button id="btnAnt" class="secondary">Anterior</button>
+            <span id="infoPagina"></span>
+            <button id="btnProx" class="secondary">Próxima</button>
+        </div>
+    </div>
+
+    <section id="editoriasBox" class="card hidden" aria-labelledby="editoriasTitulo">
+        <h2 id="editoriasTitulo">Categorias (Editorias)</h2>
+        <p>Cadastre novas editorias ou desative as que não serão mais usadas. Notícias antigas preservam seu vínculo.</p>
+        <form id="editoriaForm">
+            <input id="editoriaId" type="hidden">
+            <label for="editoriaNome">Nome *</label>
+            <input id="editoriaNome" required maxlength="100" placeholder="Ex.: Ciência">
+            <label for="editoriaSlug">Slug (gerado pelo nome se deixado vazio)</label>
+            <input id="editoriaSlug" maxlength="120" pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="Ex.: ciencia">
+            <label for="editoriaDescricao">Descrição</label>
+            <textarea id="editoriaDescricao" maxlength="1000"></textarea>
+            <label for="editoriaAtiva"><input id="editoriaAtiva" type="checkbox" checked> Ativa</label>
+            <div class="acoes">
+                <button type="submit">Salvar editoria</button>
+                <button id="editoriaCancelar" type="button" class="secondary">Novo cadastro</button>
+            </div>
+        </form>
+        <div id="editoriaErro" class="erro" role="alert"></div>
+        <div id="listaEditorias"></div>
+    </section>
+    <script src="/assets/admin.js" defer></script>
+</body>
+</html>

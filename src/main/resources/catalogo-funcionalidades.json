@@ -1,0 +1,269 @@
+[
+  {
+    "codigo": "editorias",
+    "nome": "Categorias / editorias",
+    "status": "API_LOCAL",
+    "classes": [
+      "model.Editoria",
+      "repository.EditoriaRepository",
+      "service.EditoriaService",
+      "controller.EditoriaController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Editorias cadastradas pelo usuario no painel."
+  },
+  {
+    "codigo": "noticias",
+    "nome": "Noticias e dashboard",
+    "status": "API_PARCIAL",
+    "classes": [
+      "model.Noticia",
+      "model.NoticiaComplemento",
+      "service.NoticiaService",
+      "controller.NoticiaController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "autores",
+    "nome": "Autores de noticias",
+    "status": "API_LOCAL",
+    "classes": [
+      "model.AutorNoticia",
+      "service.AutorNoticiaService",
+      "controller.AutorNoticiaController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "artigos",
+    "nome": "Artigos",
+    "status": "API_LOCAL",
+    "classes": [
+      "model.Artigo",
+      "service.ArtigoService",
+      "controller.ArtigoController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "articulistas",
+    "nome": "Articulistas",
+    "status": "API_LOCAL",
+    "classes": [
+      "model.Articulista",
+      "service.ArticulistaService",
+      "controller.ArticulistaController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "impressos",
+    "nome": "Impressos e PDF",
+    "status": "API_LOCAL",
+    "classes": [
+      "model.Impresso",
+      "service.ImpressoService",
+      "controller.ImpressoController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "publicidade",
+    "nome": "Videos publicitarios",
+    "status": "API_LOCAL",
+    "classes": [
+      "model.VideoPublicitario",
+      "service.VideoPublicitarioService",
+      "controller.VideoPublicitarioController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "newsletter",
+    "nome": "Newsletter",
+    "status": "API_LOCAL",
+    "classes": [
+      "model.NewsletterInscrito",
+      "service.NewsletterService",
+      "controller.NewsletterController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "relatorios",
+    "nome": "Relatorio editorial por periodo",
+    "status": "API_LOCAL",
+    "classes": [
+      "repository.RelatorioRepository",
+      "service.RelatorioService",
+      "controller.RelatorioController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "pautas",
+    "nome": "Pautas editoriais / IA",
+    "status": "API_PARCIAL",
+    "classes": [
+      "model.PautaIA",
+      "model.StatusPauta",
+      "service.PautaIAService",
+      "integration.AnalisePautaPort",
+      "service.PoliticaAgenteIA"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "gmail",
+    "nome": "Gmail e OAuth",
+    "status": "CONTRATO",
+    "classes": [
+      "integration.GmailPort",
+      "model.GmailIgnorado"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Interface disponivel; integracao externa nao conectada."
+  },
+  {
+    "codigo": "editor_ia",
+    "nome": "Assistente editorial e comandos pessoais",
+    "status": "API_PARCIAL",
+    "classes": [
+      "model.ComandoIA",
+      "service.ComandoIAService",
+      "controller.ComandoIAController",
+      "service.AssistenteEditorService",
+      "model.AcaoEditor",
+      "integration.AssistenteEditorialPort"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "importacao",
+    "nome": "Importacao de noticias por URL e lote",
+    "status": "CONTRATO",
+    "classes": [
+      "integration.ImportacaoNoticiaPort"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Interface disponivel; integracao externa nao conectada."
+  },
+  {
+    "codigo": "saas",
+    "nome": "Consulta e migracao de noticias SaaS",
+    "status": "CONTRATO",
+    "classes": [
+      "integration.SaasNoticiasPort"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Interface disponivel; integracao externa nao conectada."
+  },
+  {
+    "codigo": "sincronizacao",
+    "nome": "Sincronizacao online e tags",
+    "status": "CONTRATO",
+    "classes": [
+      "integration.SincronizacaoNoticiasPort",
+      "integration.ResultadoIntegracao",
+      "model.TagEditorial"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Interface disponivel; integracao externa nao conectada."
+  },
+  {
+    "codigo": "guarani",
+    "nome": "Publicacao Guarani",
+    "status": "CONTRATO",
+    "classes": [
+      "integration.GuaraniPublicacaoPort"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Interface disponivel; integracao externa nao conectada."
+  },
+  {
+    "codigo": "jornal_empresarial",
+    "nome": "Publicacao Jornal Empresarial",
+    "status": "CONTRATO",
+    "classes": [
+      "integration.JornalEmpresarialPort"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Interface disponivel; integracao externa nao conectada."
+  },
+  {
+    "codigo": "cache",
+    "nome": "Cache premium e loterias",
+    "status": "CONTRATO",
+    "classes": [
+      "integration.CachePremiumPort"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Interface disponivel; integracao externa nao conectada."
+  },
+  {
+    "codigo": "midia",
+    "nome": "Galeria, imagens e arquivos",
+    "status": "API_PARCIAL",
+    "classes": [
+      "service.GaleriaNoticiaService",
+      "controller.GaleriaNoticiaController",
+      "integration.ArmazenamentoMidiaPort"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "manutencao",
+    "nome": "Manutencao de dados e esquema",
+    "status": "CONTRATO",
+    "classes": [
+      "integration.ManutencaoLegadoPort"
+    ],
+    "arquivosPhp": [],
+    "observacoes": "Interface disponivel; integracao externa nao conectada."
+  },
+  {
+    "codigo": "autenticacao",
+    "nome": "Autenticacao e sessao",
+    "status": "API_LOCAL",
+    "classes": [
+      "service.AuthService",
+      "security.JwtService",
+      "security.AccessPolicy",
+      "controller.AuthController"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "infraestrutura",
+    "nome": "Infraestrutura e interface",
+    "status": "INFRAESTRUTURA",
+    "classes": [
+      "GerenciadorApplication",
+      "dto.PageResponse",
+      "security.HtmlContent"
+    ],
+    "arquivosPhp": [],
+    "observacoes": ""
+  },
+  {
+    "codigo": "fora_escopo",
+    "nome": "Jogos e concursos",
+    "status": "FORA_ESCOPO",
+    "classes": [],
+    "arquivosPhp": [],
+    "observacoes": ""
+  }
+]

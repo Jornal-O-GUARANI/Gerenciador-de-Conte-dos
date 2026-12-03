@@ -1,0 +1,46 @@
+target/
+.env
+.env.*
+!.env.example
+.m2/
+
+# Compilacao, logs, caches e arquivos locais
+*.class
+*.jar
+*.war
+*.log
+*.tmp
+*.bak
+*.zip
+*.7z
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+output/
+uploads/
+
+# Bancos, dumps e backups
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+backup/
+backups/
+
+# Chaves, certificados privados e configuracoes de ambiente
+*.key
+*.pem
+*.jks
+*.p12
+*.pfx
+**/application-local.*
+**/application-prod.*
+**/settings.xml
+**/settings-security.xml
+
+# Testes mantidos apenas no ambiente local
+/src/test/
